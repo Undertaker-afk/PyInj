@@ -1,0 +1,48 @@
+{
+    "injection_timeout": 30,
+    "max_retries": 3,
+    "stealth_mode": true,
+    "clean_artifacts": true,
+    "hide_process": true,
+    "bypass_protection": true,
+    "default_method": 2,
+    "auto_refresh_processes": true,
+    "log_level": "INFO",
+    "anti_debug": {
+        "patch_peb": true,
+        "bypass_check_remote_debugger": true,
+        "bypass_nt_query_information": true,
+        "hide_from_debugger": true
+    },
+    "memory": {
+        "allocate_in_chunks": true,
+        "chunk_size": 4096,
+        "random_allocation": true,
+        "protection_mask": 0x40
+    },
+    "driver": {
+        "verify_certificate": true,
+        "certificate_path": "certificates/driver_cert.pem",
+        "auto_load": true,
+        "service_name_prefix": "PyInj"
+    },
+    "gui": {
+        "window_width": 800,
+        "window_height": 600,
+        "auto_refresh_interval": 30,
+        "show_system_processes": false
+    },
+    "logging": {
+        "file_logging": true,
+        "log_file": "pyinj.log",
+        "max_file_size": "10MB",
+        "backup_count": 5,
+        "console_output": true
+    },
+    "security": {
+        "require_admin": true,
+        "check_signatures": true,
+        "allowed_processes": [],
+        "blocked_processes": ["wininit.exe", "csrss.exe", "services.exe", "lsass.exe"]
+    }
+}

@@ -1,0 +1,32 @@
+"""
+Requirements for PyInj DLL Injector
+Install with: pip install -r requirements.txt
+"""
+
+# Core dependencies
+pyimgui>=2.0.0
+glfw>=2.7.0
+PyOpenGL>=3.1.7
+
+# Process enumeration
+psutil>=5.9.0
+
+# Windows API access
+pywin32>=306; sys_platform == "win32"
+
+# Cryptographic operations
+cryptography>=41.0.0
+
+# JSON configuration
+jsonschema>=4.17.0
+
+# Logging and debugging
+colorlog>=6.7.0
+
+# Optional: Advanced features
+# Uncomment if needed for enhanced functionality
+# pycryptodome>=3.18.0  # Advanced cryptography
+# capstone>=5.0.0      # Disassembly framework
+# keystone-engine>=0.9.2  # Assembly engine
+# yara-python>=4.3.0   # Pattern matching
+# volatility3>=2.0.0   # Memory analysis
